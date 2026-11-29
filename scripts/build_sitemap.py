@@ -39,7 +39,7 @@ HEBREW_MONTHS = {
     7: "יולי", 8: "אוגוסט", 9: "ספטמבר", 10: "אוקטובר", 11: "נובמבר", 12: "דצמבר",
 }
 MAIN_TYPES = ("Article", "CollectionPage", "WebSite", "ProfilePage", "WebPage")
-DATE_RE = re.compile(r'"dateModified": "(\d{4}-\d{2}-\d{2})"')
+DATE_RE = re.compile(r'"dateModified": "(\d{4}-\d{2}-\d{2})(T[0-9:.+\-Z]+)?"')
 TIME_RE = re.compile(r'<time datetime="\d{4}-\d{2}-\d{2}">[^<]*</time>')
 IMG_RE = re.compile(r'<img[^>]*\ssrc="/?(images/item-\d+\.webp)"')
 LLMS_RE = re.compile(r"^(- )?עודכן לאחרונה: \d{4}-\d{2}-\d{2}$", re.M)
@@ -67,7 +67,7 @@ def date_of(source: str, page: pathlib.Path) -> str:
     for wanted in MAIN_TYPES:
         for item in graph:
             if item.get("@type") == wanted and item.get("dateModified"):
-                return item["dateModified"]
+                return item["dateModified"][:10]  # ProfilePage carries a full DateTime
     raise SystemExit(f"{page}: no main entity with dateModified")
 
 
@@ -163,7 +163,7 @@ def touch(targets: list[str]) -> None:
         source = page.read_text(encoding="utf-8")
         if len(DATE_RE.findall(source)) != 1:
             raise SystemExit(f"{page}: expected exactly one dateModified")
-        page.write_text(DATE_RE.sub(f'"dateModified": "{today}"', source), encoding="utf-8")
+        page.write_text(DATE_RE.sub(lambda m: f'"dateModified": "{today}{m.group(2) or ""}"', source), encoding="utf-8")
         print(f"touched {page.relative_to(ROOT)} -> {today}")
 
 
