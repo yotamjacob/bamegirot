@@ -33,6 +33,11 @@
       "source": "/:path+/index.html",
       "destination": "/:path+/",
       "permanent": true
+    },
+    {
+      "source": "/guides/inherited-library-books/",
+      "destination": "/guides/heavy-items-worth-least/",
+      "permanent": true
     }
   ],
   "headers": [
