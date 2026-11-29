@@ -160,7 +160,7 @@ change.
   tools; start a fresh one. Cloud routines can't reach Composio (network blocked, and
   custom claude.ai connectors need the org admin), so monitoring runs as desktop
   scheduled tasks.
-- **Scheduled tasks:** `bamegirot-weekly-seo-report` (Sundays, SEO + Ads, report-only)
+- **Scheduled tasks:** `bamegirot-weekly-seo-report` (Sundays, SEO + Ads; ships up to 3 SEO edits itself, Ads propose-only)
   and `bamegirot-ads-review` (manual, deep Ads review). Both report back in chat.
 - **Google Ads is report-and-propose only.** Never change campaigns, budgets, bids,
   keywords, negatives or ads without the owner's explicit yes for that change.
