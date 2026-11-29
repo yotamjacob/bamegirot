@@ -151,6 +151,24 @@ Vercel project: `mom-antiques` (`.vercel/project.json`). The GitHub repo is
 also connected, so a push to `main` deploys too — avoid doing both for one
 change.
 
+## Monitoring and Google Ads (tooling on the owner's Mac, not in the repo)
+
+- **Data access:** a user-scope Composio MCP server (`composio`, set up 2026-11-29)
+  with three connections: `bamegirot-gsc` (Search Console, `sc-domain:bamegirot.com`),
+  `bamegirot-bing` (Bing, `https://www.bamegirot.com/`) and `bamegirot-ads` (Google Ads
+  customer `5428912327`, ILS). A session started before Composio loaded can't see these
+  tools; start a fresh one. Cloud routines can't reach Composio (network blocked, and
+  custom claude.ai connectors need the org admin), so monitoring runs as desktop
+  scheduled tasks.
+- **Scheduled tasks:** `bamegirot-weekly-seo-report` (Sundays, SEO + Ads, report-only)
+  and `bamegirot-ads-review` (manual, deep Ads review). Both report back in chat.
+- **Google Ads is report-and-propose only.** Never change campaigns, budgets, bids,
+  keywords, negatives or ads without the owner's explicit yes for that change.
+- **Reports go in the chat, never as `.md` files in the repo.**
+- **Progress log:** the owner keeps a living status/decision/ideas log in Claude's
+  project memory (`bamegirot-log`). Update it at the end of every task so a new
+  session can pick up without this conversation.
+
 ## Git
 
 Remote is pinned to the **personal** account:
