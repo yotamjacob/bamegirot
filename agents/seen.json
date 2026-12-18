@@ -2509,6 +2509,24 @@
       "nameKey": "myavnecoil",
       "name": "myavne.co.il",
       "url": "https://www.myavne.co.il/...שוש-וחיים-שגב-זל"
+    },
+    {
+      "key": "4israel.co.il/he/yad2/antiques",
+      "nameKey": "4israelcoilקטגורייתעתיקות",
+      "name": "4israel.co.il — קטגוריית עתיקות",
+      "url": "https://4israel.co.il/he/yad2/antiques/"
+    },
+    {
+      "key": "luahmodaot.co.il",
+      "nameKey": "luahmodaotcoil",
+      "name": "luahmodaot.co.il",
+      "url": "https://luahmodaot.co.il/"
+    },
+    {
+      "key": "asfanet.co.il",
+      "nameKey": "asfanetcoil",
+      "name": "asfanet.co.il",
+      "url": "http://www.asfanet.co.il/"
     }
   ],
   "intel": [
@@ -3995,6 +4013,14 @@
       "actionable": 0,
       "sent": false,
       "opportunities": 0
+    },
+    {
+      "at": "2026-12-18T10:14:59.100Z",
+      "mode": "daily",
+      "total": 3,
+      "actionable": 0,
+      "sent": false,
+      "opportunities": 3
     }
   ]
 }
