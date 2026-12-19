@@ -2527,6 +2527,48 @@
       "nameKey": "asfanetcoil",
       "name": "asfanet.co.il",
       "url": "http://www.asfanet.co.il/"
+    },
+    {
+      "key": "green-kfarsaba.co.il/forum/9-------/15301-%d7%9e%d7%9b%d7%99%d7%a8%d7%aa-%d7%aa%d7%9b%d7%95%d7%9c%d7%aa-%d7%93%d7%99%d7%a8%d7%94",
+      "nameKey": "פורוםקהילתיירוקכפרסבא",
+      "name": "פורום קהילתי ירוק כפר סבא",
+      "url": "http://www.green-kfarsaba.co.il/forum/9-------/15301-מכירת-תכולת-דירה"
+    },
+    {
+      "key": "telavivi.news/tlv-city-garage-sale",
+      "nameKey": "telavivinews",
+      "name": "telavivi.news",
+      "url": "https://telavivi.news/tlv-city-garage-sale/"
+    },
+    {
+      "key": "tlv-garage-sale.vercel.app",
+      "nameKey": "מפתאירועגראזסיילתלאביב",
+      "name": "מפת אירוע גראז' סייל תל אביב",
+      "url": "https://tlv-garage-sale.vercel.app/"
+    },
+    {
+      "key": "מכירות קהילתיות",
+      "nameKey": "מכירותקהילתיות",
+      "name": "מכירות קהילתיות",
+      "url": ""
+    },
+    {
+      "key": "sigallery.co.il",
+      "nameKey": "רעשמסחריסוחריםוחברותפינוי",
+      "name": "רעש מסחרי — סוחרים וחברות פינוי",
+      "url": "https://www.sigallery.co.il"
+    },
+    {
+      "key": "homeless.co.il/yad2/inumber3=46$$inumber1=-1",
+      "nameKey": "homelessפידתכולתדירה",
+      "name": "Homeless — פיד תכולת דירה",
+      "url": "https://www.homeless.co.il/yad2/inumber3=46$$inumber1=-1"
+    },
+    {
+      "key": "hagabay.net",
+      "nameKey": "hagabaynet",
+      "name": "hagabay.net",
+      "url": "https://hagabay.net"
     }
   ],
   "intel": [
@@ -4021,6 +4063,14 @@
       "actionable": 0,
       "sent": false,
       "opportunities": 3
+    },
+    {
+      "at": "2026-12-19T09:48:19.925Z",
+      "mode": "daily",
+      "total": 7,
+      "actionable": 0,
+      "sent": false,
+      "opportunities": 7
     }
   ]
 }
