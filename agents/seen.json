@@ -869,6 +869,48 @@
       "nameKey": "מרכזארכיאולוגידררוברטדויטש",
       "name": "מרכז ארכיאולוגי — ד\"ר רוברט דויטש",
       "url": "https://il.bidspirit.com/ui/houses/deutsch,false?lang=he"
+    },
+    {
+      "key": "meitavmoving.co.il/maavar-ledior-mugan",
+      "nameKey": "מיטבהובלותmeitavmoving",
+      "name": "מיטב הובלות (Meitav Moving)",
+      "url": "https://meitavmoving.co.il/maavar-ledior-mugan/"
+    },
+    {
+      "key": "open-house.co.il",
+      "nameKey": "ביתפתוחביתממכרנכסיםדרורפרי",
+      "name": "בית פתוח – בית ממכר נכסים, דרור פרי",
+      "url": "https://www.open-house.co.il/"
+    },
+    {
+      "key": "il.bidspirit.com/ui/houses/matsart,false",
+      "nameKey": "מצארטmatsart",
+      "name": "מצארט (Matsart)",
+      "url": "https://il.bidspirit.com/ui/houses/matsart,false?lang=he"
+    },
+    {
+      "key": "haifanadlanharel.co.il",
+      "nameKey": "הראלברודסלינדלןבכרמל",
+      "name": "הראל ברודסלי — נדל\"ן בכרמל",
+      "url": "https://haifanadlanharel.co.il/"
+    },
+    {
+      "key": "eliezer-movers.co.il/page.aspx",
+      "nameKey": "הובלותאליעזר",
+      "name": "הובלות אליעזר",
+      "url": "http://www.eliezer-movers.co.il/page.aspx?id=75"
+    },
+    {
+      "key": "shlomot.org.il",
+      "nameKey": "שלומותייעוץוהכוונהלבתיאבות",
+      "name": "שלומות — ייעוץ והכוונה לבתי אבות",
+      "url": "https://shlomot.org.il/"
+    },
+    {
+      "key": "easy.co.il/page/24495782",
+      "nameKey": "המרסייטhammersite",
+      "name": "המרסייט / Hammersite",
+      "url": "https://easy.co.il/page/24495782"
     }
   ],
   "opportunities": [
@@ -2569,6 +2611,18 @@
       "nameKey": "hagabaynet",
       "name": "hagabay.net",
       "url": "https://hagabay.net"
+    },
+    {
+      "key": "tntworldshop.co.il/antique-valuation-service",
+      "nameKey": "tntworldshopcoil",
+      "name": "tntworldshop.co.il",
+      "url": "https://tntworldshop.co.il/antique-valuation-service/"
+    },
+    {
+      "key": "grippo.co.il/professional-silver-evaluation",
+      "nameKey": "grippocoil",
+      "name": "grippo.co.il",
+      "url": "https://grippo.co.il/professional-silver-evaluation/"
     }
   ],
   "intel": [
@@ -3237,17 +3291,51 @@
       "nameKey": "לאאומתבסבבזהידשרהכיעדתרומהלציודרפואיוסיע",
       "name": "לא אומת בסבב זה: יד שרה כיעד תרומה לציוד רפואי וסיעודי שנשאר בדירה",
       "url": ""
+    },
+    {
+      "key": "yerushale.com",
+      "nameKey": "מתחרהחדששמותגכולועלירושהירושהלהאוצרותוינ",
+      "name": "מתחרה חדש שמותג כולו על \"ירושה\" — ירושה'לה / אוצרות וינטג'",
+      "url": "https://www.yerushale.com"
+    },
+    {
+      "key": "kolzchut.org.il/he/%d7%a2%d7%a1%d7%a7%d7%94_%d7%91%d7%a8%d7%95%d7%9b%d7%9c%d7%95%d7%aa",
+      "nameKey": "רגולציהללאבעליםבעבריתעסקתרוכלות14יוםוארב",
+      "name": "רגולציה ללא בעלים בעברית — עסקת רוכלות: 14 יום, וארבעה חודשים לאזרח ותיק",
+      "url": "https://www.kolzchut.org.il/he/עסקה_ברוכלות"
+    },
+    {
+      "key": "hshalom-safe.co.il/blog-deceased-safe.html",
+      "nameKey": "פערתוכןנקיהכספתשלהנפטר",
+      "name": "פער תוכן נקי — הכספת של הנפטר",
+      "url": "https://www.hshalom-safe.co.il/blog-deceased-safe.html"
+    },
+    {
+      "key": "calliber.co.il/service/appraisal-apartment-contents",
+      "nameKey": "נראותהניסוחהרהיטישלהשאילתההמרכזיתוהאגרגט",
+      "name": "נראות — הניסוח ה\"רהיטי\" של השאילתה המרכזית, והאגרגטור Calliber שתפס את שם השירות",
+      "url": "https://calliber.co.il/service/appraisal-apartment-contents/"
+    },
+    {
+      "key": "antique.org.il/%d7%9e%d7%a2%d7%a8%d7%99%d7%9a-%d7%a9%d7%a2%d7%95%d7%a0%d7%99-%d7%99%d7%93",
+      "nameKey": "המתחרההוותיקהantiqueorgilבנתהסילוהערכהלפ",
+      "name": "המתחרה הוותיקה antique.org.il בנתה סילו הערכה לפי פריט — והזדמנות בשאילתת השעון",
+      "url": "https://antique.org.il/מעריך-שעוני-יד/"
+    },
+    {
+      "key": "bogatart.co.il/index.php/collectible/20-fairs-markets-clubs-general",
+      "nameKey": "ערוץירידיםומועדוניאספניםבתוךהרצועהדורשאי",
+      "name": "ערוץ — ירידים ומועדוני אספנים בתוך הרצועה (דורש אימות טלפוני)",
+      "url": "http://bogatart.co.il/index.php/collectible/20-fairs-markets-clubs-general"
+    },
+    {
+      "key": "evel.co.il/document/73,101,79.aspx",
+      "nameKey": "ערוץתוכןשדורששיקולדעתאנושיפורטלאבלאינפו",
+      "name": "ערוץ תוכן שדורש שיקול דעת אנושי — פורטל \"אבל אינפו\"",
+      "url": "https://www.evel.co.il/document/73,101,79.aspx"
     }
   ],
   "runs": [
-    {
-      "at": "2026-08-05T06:22:12.357Z",
-      "mode": "daily",
-      "total": 7,
-      "actionable": 0,
-      "sent": false,
-      "opportunities": 7
-    },
     {
       "at": "2026-08-05T10:38:57.197Z",
       "mode": "full",
@@ -4071,6 +4159,16 @@
       "actionable": 0,
       "sent": false,
       "opportunities": 7
+    },
+    {
+      "at": "2026-12-20T09:52:10.484Z",
+      "mode": "full",
+      "total": 16,
+      "actionable": 14,
+      "sent": true,
+      "partners": 7,
+      "opportunities": 2,
+      "intel": 7
     }
   ]
 }
