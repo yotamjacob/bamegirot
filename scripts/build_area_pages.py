@@ -374,6 +374,7 @@ CITIES = [
         "neighbors": ["ramat-hasharon", "herzliya"],
         "image": ("item-08", 854, 640, "מזנון תצוגה עתיק מעץ לצד כיסא"),
         "guides": ["buying-apartment-contents", "heavy-items-worth-least", "porcelain-and-ceramics-value", "framed-art-value"],
+        "callout": "אני קונה תכולת דירה בתל אביב, חלקית או מלאה, בעיקר פריטי וינטג׳: רהיטים, גופי תאורה, כלי כסף ונחושת, קרמיקה ישראלית, ציורים והדפסים, מצלמות ופסלונים. את מה שמתאים יותר למכירה אני מעריכה ומלווה למכירה ברשת, במכירת בית פתוחה או במכירה פומבית. הצעד הראשון: כמה תמונות בוואטסאפ.",
     },
     {
         "slug": "ramat-hasharon",
