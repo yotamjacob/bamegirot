@@ -19,13 +19,10 @@ name: Leads digest
 #   * a guard so only the FIRST success on a given day actually runs
 #
 # CADENCE
-#   Sunday (start of the Israeli work week) → FULL run: partners + opportunities
-#                                             + market intel. Always emails,
-#                                             even when empty, so a quiet week
-#                                             is never confused with a dead cron.
-#   Mon-Sat                                 → DAILY run: opportunities only.
-#                                             Emails only when there is
-#                                             something new.
+#   Every day → DAILY run: opportunities only. Emails only when there is
+#               something actionable. The Sunday FULL run (weekly report) was
+#               stopped by the owner on 2026-12-21; it is still available as
+#               the manual "full" mode.
 on:
   schedule:
     - cron: '0 4 * * *'    # 07:00 IDT / 06:00 IST
@@ -103,14 +100,11 @@ jobs:
             exit 0
           fi
 
-          # Sunday (local) gets the full three-track report; the rest of the
-          # week gets the cheap, time-sensitive opportunities scan only.
-          DOW=$(TZ="$TZ_NAME" date +%u)   # 1=Mon … 7=Sun
-          if [ "$DOW" -eq 7 ]; then
-            echo "Sunday — full run"; echo "mode=full" >> "$GITHUB_OUTPUT"
-          else
-            echo "weekday — daily run"; echo "mode=daily" >> "$GITHUB_OUTPUT"
-          fi
+          # Every day, Sunday included, gets the opportunities scan only, which
+          # emails only when something actionable turns up. The Sunday full
+          # report ("דוח שבועי") was stopped at the owner's request
+          # (2026-12-21); run mode "full" by hand if it is ever wanted again.
+          echo "daily run"; echo "mode=daily" >> "$GITHUB_OUTPUT"
           echo "run=true" >> "$GITHUB_OUTPUT"
 
   digest:
