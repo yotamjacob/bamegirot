@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.bamegirot.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://www.bamegirot.com/images/item-22.webp</image:loc>
     </image:image>
@@ -85,11 +85,11 @@
   </url>
   <url>
     <loc>https://www.bamegirot.com/about/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.bamegirot.com/en/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.bamegirot.com/guides/</loc>
@@ -240,7 +240,7 @@
   </url>
   <url>
     <loc>https://www.bamegirot.com/guides/who-to-call-for-apartment-contents/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.bamegirot.com/areas/</loc>

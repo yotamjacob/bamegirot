@@ -5,7 +5,7 @@
 ---
 
 URL: https://www.bamegirot.com/
-עודכן: 2026-12-21
+עודכן: 2026-12-22
 
 מומחית שבצד שלכם — הערכה מקצועית וליווי עד שהחפצים נמכרים במחיר הטוב ביותר
 
@@ -188,19 +188,19 @@ URL: https://www.bamegirot.com/
 ---
 
 URL: https://www.bamegirot.com/about/
-עודכן: 2026-11-29
+עודכן: 2026-12-22
 
 # ליאור בוכשטב: מי אני ואיך אני עובדת
 
-במגירות · הערכת ומכירת תכולת דירה ועזבונות, מתל אביב ועד חיפה · עודכן בנובמבר 2026
+במגירות · הערכת ומכירת תכולת דירה ועזבונות, מתל אביב ועד חיפה · עודכן בדצמבר 2026
 
-בקצרה: אני ליאור בוכשטב, הבעלים של במגירות. מעל 5 שנים אני מעריכה תכולת דירה ועזבונות ומלווה משפחות במכירת עתיקות ופריטי וינטג׳, מתל אביב ועד חיפה.
+בקצרה: אני ליאור בוכשטב, הבעלים של במגירות. מעל 5 שנים אני מעריכה, מוכרת וקונה תכולת דירה ועזבונות, בעיקר עתיקות ופריטי וינטג׳, מתל אביב ועד חיפה.
 
 ## מה אני עושה
 
 מעל 5 שנים אני מלווה אנשים דרך אחד הרגעים הכי עמוסי-רגשות בחיים: פינוי בית של הורים, ניהול עיזבון, ופרידה מחפצים שמחזיקים בתוכם שנים של זכרונות. ליוויתי עד היום עשרות משפחות.
 
-אני עוברת על התכולה, אומרת מה שווה ומה פחות, ממליצה איפה ואיך למכור כל פריט — ברשת, במכירת בית פתוחה או במכירה פומבית — ומלווה את המכירה. המטרה שלי תמיד אחת: שכל לקוח יצא מהתהליך עם תחושה שעשה את הדבר הנכון.
+אני עוברת על התכולה, אומרת מה שווה ומה פחות, ממליצה איפה ואיך למכור כל פריט — ברשת, במכירת בית פתוחה או במכירה פומבית — ומלווה את המכירה. אני גם קונה תכולת דירה, חלקית או מלאה, בעיקר פריטי וינטג׳: רהיטים, גופי תאורה, כלי כסף ונחושת, קרמיקה ישראלית, ציורים והדפסים, מצלמות ופסלונים. ריהוט רגיל, בגדים וכלי בית יומיומיים אני לא קונה; לאלה מתאימים חברת פינוי או תרומה. מה אני קונה ואיך זה עובד . המטרה שלי תמיד אחת: שכל לקוח יצא מהתהליך עם תחושה שעשה את הדבר הנכון.
 
 ## במה אני מתמחה
 
@@ -257,19 +257,19 @@ URL: https://www.bamegirot.com/about/
 ---
 
 URL: https://www.bamegirot.com/en/
-עודכן: 2026-11-19
+עודכן: 2026-12-22
 
-# Home contents and estate appraisal in Israel, from Tel Aviv to Haifa
+# Buying, appraising and selling home contents in Israel, from Tel Aviv to Haifa
 
 Lior Buchstab · Bamegirot (במגירות) · Tel Aviv to Haifa
 
-In short: Bamegirot is a home contents and estate appraisal service in Israel, run by Lior Buchstab. She visits the apartment, tells the family what is worth something and what is not, recommends where and how to sell each item (online, at an open-house sale or at auction), and guides the sale. Service area: Tel Aviv to Haifa.
+In short: Bamegirot is Lior Buchstab's business in Israel: appraising, selling and buying home contents and estates. She visits the apartment, tells the family what is worth something and what is not, buys vintage items herself, and sells the rest online, at an open-house sale or at auction. Service area: Tel Aviv to Haifa.
 
 ## Who it is for
 
 Families who need to empty a parent's apartment, heirs dividing an estate, and anyone who suspects that a painting, a silver set or a piece of furniture may be worth more than a clearance company would assume. The right order is simple: first find out what is there, then decide what to do with it. Clearance comes last, not first.
 
-## What Lior appraises
+## What Lior buys and appraises
 
 - Paintings and framed art
 
@@ -291,7 +291,7 @@ Families who need to empty a parent's apartment, heirs dividing an estate, and a
 
 ## What Bamegirot is not
 
-Not a certified appraiser for court or insurance purposes, not a contents dealer who buys the apartment's contents for cash, and not a removal company. When one of those is what a family needs, Lior says so.
+Not a certified appraiser for court or insurance purposes, and not a removal company. When a family needs one of those, Lior says so.
 
 ## Service area
 
@@ -301,7 +301,7 @@ Tel Aviv , Ramat Hasharon , Herzliya , Ra'anana , Kfar Saba , Hod Hasharon , Net
 
 ### Does Bamegirot buy the contents of the apartment?
 
-No. Lior appraises the items, recommends where and how to sell each one, and guides the sale. Items are sold to buyers on the open market, so she has no interest in a low price.
+Yes. Lior buys home contents, in part or in full, mainly vintage items: furniture, lighting, silver and copper, Israeli ceramics, paintings and prints, cameras and figurines. Items that suit a sale better, she appraises and sells online, at an open-house sale or at auction. Ordinary furniture, clothes and everyday housewares are a better fit for a removal company or a donation.
 
 ### Is Lior a certified appraiser for court or insurance?
 
@@ -1912,11 +1912,11 @@ URL: https://www.bamegirot.com/guides/what-affects-value/
 ---
 
 URL: https://www.bamegirot.com/guides/who-to-call-for-apartment-contents/
-עודכן: 2026-11-29
+עודכן: 2026-12-22
 
 # שמאי תכולה, סוחר, חברת פינוי או מעריכה? למי פונים עם תכולת דירה
 
-ליאור בוכשטב · במגירות · הערכת ומכירת תכולת דירה ועזבונות , מתל אביב ועד חיפה · עודכן בנובמבר 2026
+ליאור בוכשטב · במגירות · הערכת ומכירת תכולת דירה ועזבונות , מתל אביב ועד חיפה · עודכן בדצמבר 2026
 
 כשמחפשים "הערכת תכולת דירה" מקבלים ערבוביה של בעלי מקצוע שנראים דומים ועושים דברים שונים לגמרי. הבלבול הזה עולה כסף: משפחות מזמינות שמאי כשהיו צריכות מוכר, או סוחר כשהיו צריכות רק לדעת מה יש. הנה המפה, כולל המקומות שבהם לא צריך אותי.
 
@@ -1964,7 +1964,7 @@ URL: https://www.bamegirot.com/guides/who-to-call-for-apartment-contents/
 
 ### מה ההבדל בין סוחר תכולות למעריכת תכולה?
 
-סוחר קונה את התכולה, בדרך כלל הכול יחד ובמזומן, וזה מתאים כשצריך לסיים מהר. מעריכת תכולה אומרת מה שווה ומה לא, ממליצה איפה ואיך למכור כל פריט ומלווה את המכירה.
+סוחר קונה את התכולה, בדרך כלל הכול יחד ובמזומן, וזה מתאים כשצריך לסיים מהר. מעריכת תכולה אומרת מה שווה ומה לא, ממליצה איפה ואיך למכור כל פריט ומלווה את המכירה. אני עושה את שניהם: קונה תכולת דירה, בעיקר פריטי וינטג׳, ואת מה שמתאים יותר למכירה מעריכה ומוכרת.
 
 ### האם "הערכה חינם" באמת חינם?
 
