@@ -2623,6 +2623,24 @@
       "nameKey": "grippocoil",
       "name": "grippo.co.il",
       "url": "https://grippo.co.il/professional-silver-evaluation/"
+    },
+    {
+      "key": "agora.co.il/cache/2024-09/2952137_o.asp",
+      "nameKey": "agoracoilסרגלמודעותעדכניותשלתכולתדירה",
+      "name": "agora.co.il — סרגל \"מודעות עדכניות של תכולת דירה\"",
+      "url": "https://www.agora.co.il/cache/2024-09/2952137_o.asp"
+    },
+    {
+      "key": "mynet.co.il",
+      "nameKey": "חדשותמקומיותולוחותמודעותעירונייםmynetכפר",
+      "name": "חדשות מקומיות ולוחות מודעות עירוניים (mynet כפר סבא, נתניה אונליין)",
+      "url": "https://www.mynet.co.il"
+    },
+    {
+      "key": "sortiraparis.com",
+      "nameKey": "רעשחיפושsortiraparisbizportaltlvonlineco",
+      "name": "רעש חיפוש — Sortiraparis, bizportal, tlvonline.co.il",
+      "url": "https://www.sortiraparis.com"
     }
   ],
   "intel": [
@@ -3336,14 +3354,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-08-06T06:25:09.334Z",
-      "mode": "daily",
-      "total": 3,
-      "actionable": 0,
-      "sent": false,
-      "opportunities": 3
-    },
     {
       "at": "2026-08-07T05:29:52.313Z",
       "mode": "daily",
@@ -4167,6 +4177,14 @@
       "actionable": 0,
       "sent": false,
       "opportunities": 0
+    },
+    {
+      "at": "2026-12-22T10:56:58.303Z",
+      "mode": "daily",
+      "total": 3,
+      "actionable": 0,
+      "sent": false,
+      "opportunities": 3
     }
   ]
 }
