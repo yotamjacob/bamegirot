@@ -3355,14 +3355,6 @@
   ],
   "runs": [
     {
-      "at": "2026-08-07T05:29:52.313Z",
-      "mode": "daily",
-      "total": 1,
-      "actionable": 0,
-      "sent": false,
-      "opportunities": 1
-    },
-    {
       "at": "2026-08-08T04:50:03.875Z",
       "mode": "daily",
       "total": 6,
@@ -4185,6 +4177,14 @@
       "actionable": 0,
       "sent": false,
       "opportunities": 3
+    },
+    {
+      "at": "2026-12-23T11:06:00.637Z",
+      "mode": "daily",
+      "total": 0,
+      "actionable": 0,
+      "sent": false,
+      "opportunities": 0
     }
   ]
 }
