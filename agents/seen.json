@@ -2641,6 +2641,12 @@
       "nameKey": "רעשחיפושsortiraparisbizportaltlvonlineco",
       "name": "רעש חיפוש — Sortiraparis, bizportal, tlvonline.co.il",
       "url": "https://www.sortiraparis.com"
+    },
+    {
+      "key": "hasharon-post.co.il/hpnews/111318",
+      "nameKey": "hasharonpost",
+      "name": "hasharon-post",
+      "url": "https://hasharon-post.co.il/hpnews/111318"
     }
   ],
   "intel": [
@@ -3354,14 +3360,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-08-08T04:50:03.875Z",
-      "mode": "daily",
-      "total": 6,
-      "actionable": 0,
-      "sent": false,
-      "opportunities": 6
-    },
     {
       "at": "2026-08-09T04:58:14.533Z",
       "mode": "full",
@@ -4185,6 +4183,14 @@
       "actionable": 0,
       "sent": false,
       "opportunities": 0
+    },
+    {
+      "at": "2026-12-24T11:07:10.237Z",
+      "mode": "daily",
+      "total": 1,
+      "actionable": 0,
+      "sent": false,
+      "opportunities": 1
     }
   ]
 }
