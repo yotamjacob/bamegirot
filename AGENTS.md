@@ -44,7 +44,8 @@ Treat these as fixed unless the user explicitly changes them:
 
 - Brand: `במגירות`; owner/voice: Lior Buchstab (`ליאור בוכשטב`),
   first-person feminine Hebrew.
-- Main service area: `מתל אביב ועד חיפה` (Tel Aviv to Haifa).
+- Main service area: `מתל אביב ועד חיפה` (Tel Aviv to Haifa). Not strict
+  (owner, 2026-12-25): towns around and between them are welcome too.
 - Canonical domain: `https://www.bamegirot.com/`.
 - WhatsApp: `972523321045`.
 - Google Ads account tag: `AW-10933411346`; the conversion label is in the
