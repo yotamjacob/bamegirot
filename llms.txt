@@ -29,12 +29,12 @@
 - [כמה שווה קריסטל ישן?](https://www.bamegirot.com/guides/crystal-and-glass-value/)
 - [הערכת כלי כסף וזיהוי חותמות כסף: כסף או ציפוי, ומה זה שווה](https://www.bamegirot.com/guides/silver-and-metalware-value/)
 - [כמה שווה תמונה ממוסגרת ישנה? מקור או הדפס](https://www.bamegirot.com/guides/framed-art-value/)
-- [איך עובדת הערכת תכולת דירה? מהשיחה הראשונה ועד המכירה](https://www.bamegirot.com/guides/how-estate-appraisal-works/)
+- [הערכת תכולת דירה: איך זה עובד, מהשיחה הראשונה ועד המכירה](https://www.bamegirot.com/guides/how-estate-appraisal-works/)
 - [למי פונים כשיש תכולת דירה? שמאי מוסמך, סוחר תכולות, חברת פינוי או מעריכה](https://www.bamegirot.com/guides/who-to-call-for-apartment-contents/)
 - [איך מחלקים תכולת דירה בין אחים ויורשים בלי ריב?](https://www.bamegirot.com/guides/dividing-contents-between-heirs/)
 - [כמה זמן לוקח למכור תכולת דירה? לוח זמנים ריאלי לפי ערוץ](https://www.bamegirot.com/guides/how-long-does-selling-contents-take/)
 - [כמה עולה הערכת תכולת דירה? מי גובה מה, ועל מה](https://www.bamegirot.com/guides/how-much-does-contents-appraisal-cost/)
-- [קניית תכולת דירה ופריטי וינטג׳: מה ליאור קונה ואיך זה עובד](https://www.bamegirot.com/guides/buying-apartment-contents/)
+- [קניית תכולת דירה מתל אביב ועד חיפה: מה ליאור קונה ואיך זה עובד](https://www.bamegirot.com/guides/buying-apartment-contents/)
 
 ## אזורי שירות
 
@@ -54,7 +54,7 @@
 - כל התוכן נכתב על ידי ליאור בוכשטב מתוך עבודת ההערכה שלה בדירות ובעזבונות; הצילומים בעמודי סוגי הפריטים הם פריטים אמיתיים מעזבונות שהיא טיפלה בהם.
 - האתר אינו מפרסם מחירונים: ערך של פריט נקבע לפי מצב, נדירות, מקור, ביקוש ושלמות, ולכן כל הערכה נעשית על הפריט עצמו.
 - בכל מדריך מופיע תאריך "עודכן ב..." גלוי, והוא זהה ל-dateModified בסכמה ול-lastmod במפת האתר (sitemap.xml).
-- עודכן לאחרונה: 2026-12-22
+- עודכן לאחרונה: 2026-12-25
 
 ## פרופילים
 
