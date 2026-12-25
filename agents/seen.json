@@ -3361,16 +3361,6 @@
   ],
   "runs": [
     {
-      "at": "2026-08-09T04:58:14.533Z",
-      "mode": "full",
-      "total": 11,
-      "actionable": 8,
-      "sent": true,
-      "partners": 0,
-      "opportunities": 3,
-      "intel": 8
-    },
-    {
       "at": "2026-08-10T05:20:24.115Z",
       "mode": "daily",
       "total": 3,
@@ -4191,6 +4181,14 @@
       "actionable": 0,
       "sent": false,
       "opportunities": 1
+    },
+    {
+      "at": "2026-12-25T11:16:41.296Z",
+      "mode": "daily",
+      "total": 0,
+      "actionable": 0,
+      "sent": false,
+      "opportunities": 0
     }
   ]
 }
