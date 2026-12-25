@@ -101,8 +101,11 @@ referral prospects and live opportunities in the Haifa–Be'er Sheva band.
 agents/digest.js    tracks, dedup, rendering, Resend delivery
 agents/prompts.js   the three research prompts — tune wording here
 agents/seen.json    dedup state, COMMITTED (CI pushes it back)
-.github/workflows/leads-digest.yml   daily scan every day (Sunday full run stopped 2026-12-21)
+.github/workflows/leads-digest.yml   manual runs only (schedule stopped 2026-12-25)
 ```
+
+**The schedule is off** (owner, 2026-12-25: no work that needs manual outreach).
+Nothing runs or emails unless someone starts the workflow by hand.
 
 The daily scan emails only when at least one opportunity comes back with
 `actionable: true` — a scan that surfaces five candidates and rejects all five

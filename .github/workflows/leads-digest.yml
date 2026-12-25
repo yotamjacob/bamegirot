@@ -19,16 +19,15 @@ name: Leads digest
 #   * a guard so only the FIRST success on a given day actually runs
 #
 # CADENCE
-#   Every day → DAILY run: opportunities only. Emails only when there is
-#               something actionable. The Sunday FULL run (weekly report) was
-#               stopped by the owner on 2026-12-21; it is still available as
-#               the manual "full" mode.
+#   OFF. The owner stopped the daily scan on 2026-12-25 (and the Sunday full
+#   report on 2026-12-21). Only manual runs work now. To bring the daily scan
+#   back, restore this block under "on:":
+#     schedule:
+#       - cron: '0 4 * * *'    # 07:00 IDT / 06:00 IST
+#       - cron: '0 5 * * *'    # 08:00 IDT / 07:00 IST
+#       - cron: '30 5 * * *'   # backup
+#       - cron: '0 6 * * *'    # backup
 on:
-  schedule:
-    - cron: '0 4 * * *'    # 07:00 IDT / 06:00 IST
-    - cron: '0 5 * * *'    # 08:00 IDT / 07:00 IST
-    - cron: '30 5 * * *'   # backup
-    - cron: '0 6 * * *'    # backup
   workflow_dispatch:
     inputs:
       mode:
